@@ -124,9 +124,11 @@ To configure the goals to execute in the POM file rather than by command line ar
 
 Because the default behavior of the plugin is to expect the output file in the root/target folder, however that will likely not exist.  In that case please specify your preferred output, for example:
 
+```
 <configuration>
-<target>${project.basedir}</target>
+    <target>${project.basedir}</target>
 </configuration>
+```
 
 When you execute the Maven package phase the output file will be created as defined by this execution:
 ```
