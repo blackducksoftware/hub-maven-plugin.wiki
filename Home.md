@@ -122,7 +122,7 @@ To configure the goals to execute in the POM file rather than by command line ar
 
 #### Multi-module projects ####
 
-Because the default behavior of the plugin is to expect the output file in the root/target folder, however that will likely not exist.  In that case please specify your preferred output, for example:
+Default behavior of the plugin is to expect the output file in the root/target folder, however that will likely not exist.  In that case please specify your preferred output within the plugin in a config block, for example:
 
 ```
 <configuration>
