@@ -134,30 +134,6 @@ Similarly, if you do not call the explicit goals, then phases will run per modul
 
 	<inherited>false</inherited>	
 
-So your final setup may look like this for a multi-module project:
-
-...
-	<plugin>
-				<groupId>com.blackducksoftware.integration</groupId>
-				<artifactId>hub-maven-plugin</artifactId>
-				<version>1.0.4</version>
-				<inherited>false</inherited>	
-				<configuration>
-				    <target>${project.basedir}</target>
-				</configuration>
-				<executions>
-					<execution>
-						<id>create-bdio-file</id>
-						<phase>package</phase>
-						<goals>
-							<goal>createHubOutput</goal>
-                                                        <goal>deployHubOutput</goal>
-						</goals>
-					</execution>
-				</executions>
-			</plugin>
-...
-
 ### Execution ###
 
 When you execute the Maven package phase the output file will be created as defined by this execution:
