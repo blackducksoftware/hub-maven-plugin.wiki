@@ -67,7 +67,7 @@ In the plugins portion of the POM file add the hub-maven-plugin configuration.  
            <plugin>
                <groupId>com.blackducksoftware.integration</groupId>
                <artifactId>hub-maven-plugin</artifactId>
-               <version>1.0.1</version>
+               <version>(latest version of the plugin)</version>
             </plugin>
         </plugins>
     </build>
