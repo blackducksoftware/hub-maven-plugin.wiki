@@ -68,6 +68,10 @@ In the plugins portion of the POM file add the hub-maven-plugin configuration.  
                <groupId>com.blackducksoftware.integration</groupId>
                <artifactId>hub-maven-plugin</artifactId>
                <version>(latest version of the plugin)</version>
+               <inherited>false</inherited>	
+               <configuration>
+                 <target>${project.basedir}</target>
+               </configuration>
             </plugin>
         </plugins>
     </build>
@@ -99,6 +103,10 @@ To configure the goals to execute in the POM file rather than by command line ar
                <groupId>com.blackducksoftware.integration</groupId>
                <artifactId>hub-maven-plugin</artifactId>
                <version>1.0.1</version>
+               <inherited>false</inherited>
+               <configuration>
+                   <target>${project.basedir}</target>
+               </configuration>
                <executions>
                    <execution>
                        <id>create-bdio-file</id>
@@ -119,20 +127,6 @@ To configure the goals to execute in the POM file rather than by command line ar
         </plugins>
     </build>
 ```
-
-#### Multi-module projects ####
-
-Default behavior of the plugin is to expect the output file in the root/target folder, however that will likely not exist.  In that case please specify your preferred output within the plugin in a config block, for example:
-
-```
-<configuration>
-    <target>${project.basedir}</target>
-</configuration>
-```
-
-Similarly, if you do not call the explicit goals, then phases will run per module and will create/deploy output per module and parent.  To eliminate this behavior we recommend supressing the inheritance of the plugin by providing the following option: 
-
-	<inherited>false</inherited>	
 
 ### Execution ###
 
