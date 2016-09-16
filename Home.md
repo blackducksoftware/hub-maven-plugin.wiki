@@ -60,6 +60,15 @@ This would apply this profile any time Maven is executed.  If this is not the de
 This section provides examples on how to invoke the plugin.
 
 ### Configure Plugin in the POM File ###
+
+#### Repositories ####
+
+Please include the following repositories
+1. JCenter (http://jcenter.bintray.com)
+2. Restlet (http://maven.restlet.com)
+
+#### Plugin ####
+
 In the plugins portion of the POM file add the hub-maven-plugin configuration.  This is shown below:
 ```
     <build>
