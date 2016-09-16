@@ -64,8 +64,8 @@ This section provides examples on how to invoke the plugin.
 #### Repositories ####
 
 Please include the following repositories
-1. JCenter (http://jcenter.bintray.com)
-2. Restlet (http://maven.restlet.com)
+* JCenter (http://jcenter.bintray.com)
+* Restlet (http://maven.restlet.com)
 
 #### Plugin ####
 
