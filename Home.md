@@ -16,20 +16,7 @@ In order to use this plugin you need to perform the following:
 Your settings.xml file used with Maven will need be updated in order to provide the plugin with the connection information for the HUB.
 
 One of your active profiles in Maven needs to define the following properties:
-```
-    <properties>
-        <hub-url>http://some.hub.server.com:8080</hub-url>
-        <hub-user>username</hub-user>
-        <hub-password>password</hub-password>
-        <hub-timeout>120</hub-timeout>
-        <hub-proxy-host>some.proxy.uri</hub-proxy-host>
-        <hub-proxy-port>1234</hub-proxy-port>
-        <hub-proxy-no-hosts></hub-proxy-no-hosts>
-        <hub-proxy-user>proxyuser</hub-proxy-user>
-        <hub-proxy-password>proxypass</hub-proxy-password>
-    </properties>
-```
-You can create a profile that contains only these properties in your settings.xml file.
+Note: You can create a profile that contains only these properties in your settings.xml file.
 ```
 <profile>
     <id>hub-build-info</id>
