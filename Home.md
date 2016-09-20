@@ -18,7 +18,7 @@ Your settings.xml file used with Maven will need be updated in order to provide 
 One of your active profiles in Maven needs to define the following properties:
 ```
     <properties>
-        <hub-url>http://some.hub.server.com</hub-url>
+        <hub-url>http://some.hub.server.com:8080</hub-url>
         <hub-user>username</hub-user>
         <hub-password>password</hub-password>
         <hub-timeout>120</hub-timeout>
@@ -34,7 +34,7 @@ You can create a profile that contains only these properties in your settings.xm
 <profile>
     <id>hub-build-info</id>
     <properties>
-        <hub-url>http://some.hub.server.com</hub-url>
+        <hub-url>http://some.hub.server.com:8080</hub-url>
         <hub-user>username</hub-user>
         <hub-password>password</hub-password>
         <hub-timeout>120</hub-timeout>
