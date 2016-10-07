@@ -4,11 +4,11 @@ A viable approach is the utilization of the maven settings.xml file and to confi
 
 The important step to remember when setting up plugins is the creation of the 'pluginGroup' outside of the profiles tag.
 
-...
-`<pluginGroups>	`
-`<pluginGroup>com.blackducksoftware.integration</pluginGroup>  `
-`</pluginGroups> `
-...
+`...`
+``<pluginGroups>	``
+``<pluginGroup>com.blackducksoftware.integration</pluginGroup>  ``
+``</pluginGroups> ``
+`...`
 
 Upon setting the pluginGroup it is now possible to establish the plugin within an individual profile.
 
