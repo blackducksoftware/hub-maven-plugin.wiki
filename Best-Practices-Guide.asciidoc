@@ -15,7 +15,7 @@ Upon setting the pluginGroup it is now possible to establish the plugin within a
 For example:
 
 
----
+----
 		<plugin>
 			<groupId>com.blackducksoftware.integration</groupId>
 			<artifactId>hub-maven-plugin</artifactId>
@@ -35,6 +35,6 @@ For example:
 					</execution>
 				</executions>
 			</plugin>
----
+----
 
 If your profile is the active profile, all package phase invocations will now create and deploy to the Black Duck Hub.  This is the simplest way to implement the plugin without needing to modify individual pom files.
