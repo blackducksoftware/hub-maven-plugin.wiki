@@ -1,6 +1,6 @@
 ## Recommended
 
-We highly recommend that you specify the plugin directly in your pom file or create a common pom file that houses the plugin.  For example all of our Maven projects use a common-maven-parent (https://github.com/blackducksoftware/common-maven-parent) approach.
+We highly recommend that you specify the plugin directly in your pom file or create a common pom file that houses the plugin.  For example all of our Maven projects use a common-maven-parent (https://github.com/blackducksoftware/common-maven-parent) approach.   Please use [standard configuration](https://github.com/blackducksoftware/hub-maven-plugin/wiki) for this approach.  
 
 ## Not Recommended
 
