@@ -13,18 +13,14 @@ The location of your settings.xml is typically in your /users/{user name}/.m2/se
 The important step to remember when setting up plugins is the creation of the 'pluginGroup' outside of the profiles tag.
 
 ****Note:  This is not recommended or supported by Maven itself, use at your own risk.****
-
 ----
     <pluginGroups>	
        <pluginGroup>com.blackducksoftware.integration</pluginGroup>  
     </pluginGroups> 
 ----
-
 Upon setting the pluginGroup it is now possible to establish the plugin within an individual profile.
 
 For example:
-
-
 ----
 		<plugin>
 			<groupId>com.blackducksoftware.integration</groupId>
