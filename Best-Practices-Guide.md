@@ -11,6 +11,7 @@ One approach is the utilization of the maven settings.xml file and to configure 
 The location of your settings.xml is typically in your /users/{user name}/.m2/settings.xml 
 
 The important step to remember when setting up plugins is the creation of the 'pluginGroup' outside of the profiles tag.
+
 ****Note:  This is not recommended or supported by Maven itself, use at your own risk.****
 
 ----
