@@ -15,9 +15,9 @@ The important step to remember when setting up plugins is the creation of the 'p
 ****Note:  This is not recommended or supported by Maven itself, use at your own risk.****
 
 ----
-<pluginGroups>	
-<pluginGroup>com.blackducksoftware.integration</pluginGroup>  
-</pluginGroups> 
+   <pluginGroups>	
+       <pluginGroup>com.blackducksoftware.integration</pluginGroup>  
+    </pluginGroups> 
 ----
 
 Upon setting the pluginGroup it is now possible to establish the plugin within an individual profile.
