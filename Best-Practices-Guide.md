@@ -1,10 +1,17 @@
-For those users with a small handful of projects to configure, the standard documentation applies.  However often is the case whereby many projects can pose a significant configuration challenge particularly when it comes to modifying numerous pom files.
+## Recommended
 
-A viable approach is the utilization of the maven settings.xml file and to configure the plugin inside a profile, the profile can then be selected as the "active" profile or fed to the maven build via the -P switch.
+We highly recommend that you specify the plugin directly in your pom file or create a common pom file that houses the plugin.  For example all of our Maven projects use a common-maven-parent (https://github.com/blackducksoftware/common-maven-parent) approach.
+
+## Not Recommended
+
+For those users with a small handful of projects to configure, the standard documentation applies. 
+
+One approach is the utilization of the maven settings.xml file and to configure the plugin inside a profile, the profile can then be selected as the "active" profile or fed to the maven build via the -P switch.
 
 The location of your settings.xml is typically in your /users/{user name}/.m2/settings.xml 
 
 The important step to remember when setting up plugins is the creation of the 'pluginGroup' outside of the profiles tag.
+****Note:  This is not recommended or supported by Maven itself, use at your own risk.****
 
 ----
 <pluginGroups>	
