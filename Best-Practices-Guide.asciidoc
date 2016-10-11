@@ -2,6 +2,8 @@ For those users with a small handful of projects to configure, the standard docu
 
 A viable approach is the utilization of the maven settings.xml file and to configure the plugin inside a profile, the profile can then be selected as the "active" profile or fed to the maven build via the -P switch.
 
+The location of your settings.xml is typically in your /users/{user name}/.m2/settings.xml 
+
 The important step to remember when setting up plugins is the creation of the 'pluginGroup' outside of the profiles tag.
 
 ----
