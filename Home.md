@@ -17,22 +17,9 @@ Your settings.xml file used with Maven will need be updated in order to provide 
 
 One of your active profiles in Maven needs to define the following properties:
 Note: You can create a profile that contains only these properties in your settings.xml file.
-```
-<profile>
-    <id>hub-build-info</id>
-    <properties>
-        <hub-url>http://some.hub.server.com:8080</hub-url>
-        <hub-user>username</hub-user>
-        <hub-password>password</hub-password>
-        <hub-timeout>120</hub-timeout>
-        <hub-proxy-host>some.proxy.uri</hub-proxy-host>
-        <hub-proxy-port>1234</hub-proxy-port>
-        <hub-proxy-no-hosts></hub-proxy-no-hosts>
-        <hub-proxy-user>proxyuser</hub-proxy-user>
-        <hub-proxy-password>proxypass</hub-proxy-password>
-    </properties>
-</profile>
-```
+
+Hub Maven Settings Parameters
+
 If you do create a profile to only contain the HUB configuration data, then make sure that the profile is active in order for the properties to be available to the plugin during the build of the project.
 
 You can include the profile to the list of active profiles by editing the activeProfiles element in the XML file.
