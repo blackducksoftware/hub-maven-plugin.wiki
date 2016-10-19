@@ -18,7 +18,7 @@ Your settings.xml file used with Maven will need be updated in order to provide 
 One of your active profiles in Maven needs to define the following properties:
 Note: You can create a profile that contains only these properties in your settings.xml file.
 
-[Hub Maven Properties](https://github.com/blackducksoftware/hub-maven-plugin/wiki/Hub-Maven-Settings-Properties)
+[Hub Maven Properties](https://github.com/blackducksoftware/hub-maven-plugin/wiki/Hub-Maven-Properties)
 
 If you do create a profile to only contain the HUB configuration data, then make sure that the profile is active in order for the properties to be available to the plugin during the build of the project.
 
