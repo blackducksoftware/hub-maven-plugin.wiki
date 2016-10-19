@@ -1,6 +1,6 @@
 # Use the following properties to specify Hub information.
 
-For versions 1.0.5 and above.
+### For versions 1.0.5 and above.
 
 ```
 <profile>
@@ -19,7 +19,7 @@ For versions 1.0.5 and above.
 </profile>
 ```
 
-For versions 1.0.4 and below.  These are now deprecated.
+### For versions 1.0.4 and below.  These are now deprecated.
 ```
 <profile>
     <id>hub-build-info</id>
