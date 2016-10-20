@@ -1,3 +1,6 @@
+## 1.0.6
+1. Backwards compatibility for old properties
+
 ## 1.0.5
 
 1.  Flag to to continue build in the event of Black Duck related failures
