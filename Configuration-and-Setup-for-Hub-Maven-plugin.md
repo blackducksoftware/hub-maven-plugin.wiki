@@ -5,7 +5,7 @@ Goals:
 
 * createHubOutput - generates the [Black Duck I/O](https://github.com/blackducksoftware/bdio) file
 * deployHubOutput - uploads the file to the hub server  (Supported in a future version of both the HUB and this Maven plugin)
-* deployHubOutputAndCheckPolicie - uploads the files and checks policies dynamically, will fail the build in case of violation.
+* deployHubOutputAndCheckPolicies - uploads the files and checks policies dynamically, will fail the build in case of violation.
 
 In order to use this plugin you need to perform the following:
 
