@@ -25,11 +25,8 @@ For example:
 		<plugin>
 			<groupId>com.blackducksoftware.integration</groupId>
 			<artifactId>hub-maven-plugin</artifactId>
-			<version>1.1.0</version>
+			<version>(latest version of the plugin)</version>
 				   <inherited>false</inherited>
-				 <configuration>
-			   <target>${project.basedir}</target>
-		   </configuration>
 				<executions>
 					<execution>
 						<id>create-bdio-file</id>
