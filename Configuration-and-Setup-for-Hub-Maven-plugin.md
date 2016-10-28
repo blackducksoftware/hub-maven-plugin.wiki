@@ -53,9 +53,6 @@ In the plugins portion of the POM file add the hub-maven-plugin configuration.  
                <artifactId>hub-maven-plugin</artifactId>
                <version>(latest version of the plugin)</version>
                <inherited>false</inherited>	
-               <configuration>
-                 <target>${project.basedir}</target>
-               </configuration>
             </plugin>
         </plugins>
     </build>
@@ -86,11 +83,8 @@ To configure the goals to execute in the POM file rather than by command line ar
            <plugin>
                <groupId>com.blackducksoftware.integration</groupId>
                <artifactId>hub-maven-plugin</artifactId>
-               <version>1.0.1</version>
+               <version>1.1.0</version>
                <inherited>false</inherited>
-               <configuration>
-                   <target>${project.basedir}</target>
-               </configuration>
                <executions>
                    <execution>
                        <id>create-bdio-file</id>
