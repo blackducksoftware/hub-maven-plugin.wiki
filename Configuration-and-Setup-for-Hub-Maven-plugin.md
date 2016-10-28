@@ -25,9 +25,9 @@ If you do create a profile to only contain the HUB configuration data, then make
 
 You can include the profile to the list of active profiles by editing the activeProfiles element in the XML file.
 ```
-  <activeProfiles>
-    <activeProfile>hub-build-info</activeProfile>
-  </activeProfiles>
+<activeProfiles>
+  <activeProfile>hub-build-info</activeProfile>
+</activeProfiles>
 ```
 This would apply this profile any time Maven is executed.  If this is not the desired behavior please read the Maven documentation on profiles and configure your environment accordingly.
 
@@ -46,16 +46,16 @@ Please include the following repositories
 
 In the plugins portion of the POM file add the hub-maven-plugin configuration.  This is shown below:
 ```
-    <build>
-       <plugins>
-           <plugin>
-               <groupId>com.blackducksoftware.integration</groupId>
-               <artifactId>hub-maven-plugin</artifactId>
-               <version>(latest version of the plugin)</version>
-               <inherited>false</inherited>	
-            </plugin>
-        </plugins>
-    </build>
+<build>
+  <plugins>
+    <plugin>
+      <groupId>com.blackducksoftware.integration</groupId>
+      <artifactId>hub-maven-plugin</artifactId>
+      <version>(latest version of the plugin)</version>
+      <inherited>false</inherited>	
+    </plugin>
+  </plugins>
+</build>
 ```
 
 * Command to Create Output File to HUB
@@ -78,32 +78,32 @@ mvn hub:createHubOutput hub:deployHubOutput
 ### Configure Execution in POM File  ###
 To configure the goals to execute in the POM file rather than by command line arguments add execution elements.  This is shown below:
 ```
-    <build>
-       <plugins>
-           <plugin>
-               <groupId>com.blackducksoftware.integration</groupId>
-               <artifactId>hub-maven-plugin</artifactId>
-               <version>(latest version of the plugin)</version>
-               <inherited>false</inherited>
-               <executions>
-                   <execution>
-                       <id>create-bdio-file</id>
-                       <phase>package</phase>
-                       <goals>
-                           <goal>createHubOutput</goal>
-                       </goals>
-                   </execution>
-                   <execution>
-                       <id>deploy-bdio-file</id>
-                       <phase>deploy</phase>
-                       <goals>
-                           <goal>deployHubOutput</goal>
-                       </goals>
-                   </execution>
-               </executions>
-            </plugin>
-        </plugins>
-    </build>
+<build>
+  <plugins>
+    <plugin>
+      <groupId>com.blackducksoftware.integration</groupId>
+      <artifactId>hub-maven-plugin</artifactId>
+      <version>(latest version of the plugin)</version>
+      <inherited>false</inherited>
+      <executions>
+        <execution>
+          <id>create-bdio-file</id>
+          <phase>package</phase>
+          <goals>
+            <goal>createHubOutput</goal>
+          </goals>
+        </execution>
+        <execution>
+          <id>deploy-bdio-file</id>
+          <phase>deploy</phase>
+          <goals>
+            <goal>deployHubOutput</goal>
+          </goals>
+        </execution>
+      </executions>
+    </plugin>
+  </plugins>
+</build>
 ```
 
 ### Execution ###
