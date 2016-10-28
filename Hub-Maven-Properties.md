@@ -13,7 +13,7 @@
         <hub.proxy.host>some.proxy.uri</hub.proxy.host>
         <hub.proxy.port>1234</hub.proxy.port>
         <hub.proxy.no.hosts></hub.proxy.no.hosts>
-        <hub.proxy.user>proxyuser</hub.proxy.user>
+        <hub.proxy.username>proxyuser</hub.proxy.username>
         <hub.proxy.password>proxypass</hub.proxy.password>
     </properties>
 </profile>
