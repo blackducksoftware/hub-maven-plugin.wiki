@@ -26,7 +26,7 @@ For example:
 			<groupId>com.blackducksoftware.integration</groupId>
 			<artifactId>hub-maven-plugin</artifactId>
 			<version>(latest version of the plugin)</version>
-				   <inherited>false</inherited>
+		        <inherited>false</inherited>
 				<executions>
 					<execution>
 						<id>create-bdio-file</id>
