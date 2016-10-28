@@ -25,7 +25,7 @@ For example:
 		<plugin>
 			<groupId>com.blackducksoftware.integration</groupId>
 			<artifactId>hub-maven-plugin</artifactId>
-			<version>1.0.4</version>
+			<version>1.1.0</version>
 				   <inherited>false</inherited>
 				 <configuration>
 			   <target>${project.basedir}</target>
