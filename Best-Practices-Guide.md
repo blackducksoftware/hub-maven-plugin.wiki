@@ -14,30 +14,30 @@ The important step to remember when setting up plugins is the creation of the 'p
 
 #### ****Note:  This is not recommended or supported by Maven itself, use at your own risk.****
 ----
-    <pluginGroups>	
-       <pluginGroup>com.blackducksoftware.integration</pluginGroup>  
-    </pluginGroups> 
+<pluginGroups>	
+  <pluginGroup>com.blackducksoftware.integration</pluginGroup>  
+</pluginGroups> 
 ----
 Upon setting the pluginGroup it is now possible to establish the plugin within an individual profile.
 
 For example:
 ----
-		<plugin>
-			<groupId>com.blackducksoftware.integration</groupId>
-			<artifactId>hub-maven-plugin</artifactId>
-			<version>(latest version of the plugin)</version>
-		        <inherited>false</inherited>
-				<executions>
-					<execution>
-						<id>create-bdio-file</id>
-						<phase>package</phase>
-						<goals>
-							<goal>createHubOutput</goal>
-							<goal>deployHubOutput</goal>
-						</goals>
-					</execution>
-				</executions>
-			</plugin>
+<plugin>
+  <groupId>com.blackducksoftware.integration</groupId>
+  <artifactId>hub-maven-plugin</artifactId>
+  <version>(latest version of the plugin)</version>
+  <inherited>false</inherited>
+  <executions>
+    <execution>
+      <id>create-bdio-file</id>
+      <phase>package</phase>
+      <goals>
+        <goal>createHubOutput</goal>
+        <goal>deployHubOutput</goal>
+      </goals>
+    </execution>
+  </executions>
+</plugin>
 ----
 
 If your profile is the active profile, all package phase invocations will now create and deploy to the Black Duck Hub.  This is the simplest way to implement the plugin without needing to modify individual pom files.
