@@ -1,5 +1,7 @@
 # Use the following properties to specify Hub information.
 
+Default values: https://github.com/blackducksoftware/hub-gradle-plugin/wiki
+
 ### For versions 1.2.0 and above.
 
 ```
