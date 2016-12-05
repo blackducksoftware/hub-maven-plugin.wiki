@@ -60,19 +60,21 @@ In the plugins portion of the POM file add the hub-maven-plugin configuration.  
 
 * Command to Create Output File to HUB
 
+ver = Your version of choice.
+
 ```
-mvn hub:createHubOutput
+mvn com.blackducksoftware.integration:hub-maven-plugin:ver:createHubOutput
 ```
 * Command to Deploy Output File to HUB
 
 ```
-hub:deployHubOutput
+mvn com.blackducksoftware.integration:hub-maven-plugin:ver:deployHubOutput
 ```
 
-* Command to Create and Deploy Output File to HUB
+* Command to Deploy and Check Policies (this will fail the build if you are in violation)
 
 ```
-mvn hub:createHubOutput hub:deployHubOutput
+mvn com.blackducksoftware.integration:hub-maven-plugin:ver:deployHubOutputAndCheckPolicies
 ```
 
 ### Configure Execution in POM File  ###
