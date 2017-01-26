@@ -22,7 +22,7 @@ Default values: https://github.com/blackducksoftware/hub-gradle-plugin/wiki
         <hub.proxy.password>proxypass</hub.proxy.password>
         <hub.scan.started.timeout>300</hub.scan.started.timeout>
         <hub.scan.finished.timeout>300</hub.scan.finished.timeout>
-        <hub.ignore.failure>false<hub.ignore.failure>
+        <hub.ignore.failure>false</hub.ignore.failure>
         <hub.create.report>false</hub.create.report>
     </properties>
 </profile>
